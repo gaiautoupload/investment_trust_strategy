@@ -1,5 +1,5 @@
 window.PUBLIC_FOLLOW_DATA = {
-  "generated_at": "2026-12-07T18:33:53.518643+08:00",
+  "generated_at": "2026-12-08T18:36:18.213108+08:00",
   "public_note": "Static follow dashboard only. Backend code, database, cache, and parameter search files are local-only.",
   "assumptions": {
     "initial_capital": 300000.0,
@@ -8,25 +8,25 @@ window.PUBLIC_FOLLOW_DATA = {
     "position_sizing": "Capital is split across up to 5 positions with integer-share sizing."
   },
   "data_status": {
-    "signal_date": "2026-12-07",
-    "latest_chip_date": "2026-12-07",
-    "latest_price_date": "2026-12-07",
-    "candidate_count": 4,
+    "signal_date": "2026-12-08",
+    "latest_chip_date": "2026-12-08",
+    "latest_price_date": "2026-12-08",
+    "candidate_count": 1,
     "warning": null
   },
   "metrics": {
     "initial_capital": 300000.0,
-    "final_value": 410831.16162261966,
-    "cash": -7669.338377380336,
-    "total_return_pct": 36.94372054087323,
-    "annualized_return_pct": 42.34666843419947,
+    "final_value": 409586.66162261966,
+    "cash": 2030.6616226196638,
+    "total_return_pct": 36.52888720753988,
+    "annualized_return_pct": 41.7103989319382,
     "start_date": "2026-01-16",
-    "end_date": "2026-12-07",
-    "closed_trade_count": 118,
-    "entry_count": 119,
+    "end_date": "2026-12-08",
+    "closed_trade_count": 121,
+    "entry_count": 122,
     "open_position_count": 5,
-    "closed_trade_win_rate_pct": 44.91525423728814,
-    "average_closed_trade_return_pct": -1.3196443233113764,
+    "closed_trade_win_rate_pct": 45.45454545454545,
+    "average_closed_trade_return_pct": -1.0331203003993774,
     "max_drawdown_pct": -44.80392448760359,
     "performance_source": "actual_follow_account"
   },
@@ -618,87 +618,26 @@ window.PUBLIC_FOLLOW_DATA = {
       "equity": 410831.16162261966,
       "cash": -7669.338377380336,
       "position_count": 5
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 409586.66162261966,
+      "cash": 2030.6616226196638,
+      "position_count": 5
     }
   ],
   "holdings": [
-    {
-      "stock_id": "8996",
-      "company_name": "高力",
-      "quantity": 78,
-      "entry_date": "2026-11-27",
-      "entry_price": 934.0,
-      "current_price_date": "2026-12-07",
-      "current_price": 1190.0,
-      "market_value": 92820.0,
-      "unrealized_return_pct": 27.40899357601714,
-      "holding_days": 10,
-      "concept_tag_names": [
-        "液冷散熱",
-        "證券券商",
-        "RF前端/功率放大器",
-        "化合物半導體/RF",
-        "投資控股",
-        "網安/網路設備",
-        "網通設備"
-      ]
-    },
-    {
-      "stock_id": "2316",
-      "company_name": "楠梓電",
-      "quantity": 618,
-      "entry_date": "2026-11-30",
-      "entry_price": 122.5,
-      "current_price_date": "2026-12-07",
-      "current_price": 118.5,
-      "market_value": 73233.0,
-      "unrealized_return_pct": -3.2653061224489743,
-      "holding_days": 7,
-      "concept_tag_names": [
-        "證券券商",
-        "NB/PC代工",
-        "PCB/HDI",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "遊戲/數位內容",
-        "電子製造服務",
-        "PCB/銅箔進階材料",
-        "基礎產業:電子零組件業"
-      ]
-    },
-    {
-      "stock_id": "2313",
-      "company_name": "華通",
-      "quantity": 410,
-      "entry_date": "2026-11-30",
-      "entry_price": 193.0,
-      "current_price_date": "2026-12-07",
-      "current_price": 217.0,
-      "market_value": 88970.0,
-      "unrealized_return_pct": 12.435233160621761,
-      "holding_days": 7,
-      "concept_tag_names": [
-        "PCB/銅箔進階材料",
-        "塑膠原料/樹脂",
-        "證券券商",
-        "NB/PC代工",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "系統整合/資服"
-      ]
-    },
     {
       "stock_id": "1815",
       "company_name": "富喬",
       "quantity": 705,
       "entry_date": "2026-12-04",
       "entry_price": 133.5,
-      "current_price_date": "2026-12-07",
-      "current_price": 113.0,
-      "market_value": 79665.0,
-      "unrealized_return_pct": -15.355805243445698,
-      "holding_days": 3,
+      "current_price_date": "2026-12-08",
+      "current_price": 113.5,
+      "market_value": 80017.5,
+      "unrealized_return_pct": -14.981273408239703,
+      "holding_days": 4,
       "concept_tag_names": [
         "證券券商",
         "工具機零組件",
@@ -714,11 +653,11 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 745,
       "entry_date": "2026-12-04",
       "entry_price": 126.0,
-      "current_price_date": "2026-12-07",
-      "current_price": 112.5,
-      "market_value": 83812.5,
-      "unrealized_return_pct": -10.71428571428571,
-      "holding_days": 3,
+      "current_price_date": "2026-12-08",
+      "current_price": 111.5,
+      "market_value": 83067.5,
+      "unrealized_return_pct": -11.507936507936511,
+      "holding_days": 4,
       "concept_tag_names": [
         "連接器/線束",
         "證券券商",
@@ -727,106 +666,78 @@ window.PUBLIC_FOLLOW_DATA = {
         "晶圓製程設備零組件",
         "精密沖壓/金屬件"
       ]
+    },
+    {
+      "stock_id": "8099",
+      "company_name": "大世科",
+      "quantity": 398,
+      "entry_date": "2026-12-08",
+      "entry_price": 198.0,
+      "current_price_date": "2026-12-08",
+      "current_price": 200.5,
+      "market_value": 79799.0,
+      "unrealized_return_pct": 1.262626262626254,
+      "holding_days": 0,
+      "concept_tag_names": [
+        "網安/網路設備",
+        "證券券商",
+        "工具機/自動化設備",
+        "工程營造",
+        "投資控股",
+        "晶圓製程設備零組件",
+        "檢測設備/服務",
+        "系統整合/資服",
+        "基礎產業:資訊服務業"
+      ]
+    },
+    {
+      "stock_id": "6409",
+      "company_name": "旭隼",
+      "quantity": 110,
+      "entry_date": "2026-12-08",
+      "entry_price": 740.0,
+      "current_price_date": "2026-12-08",
+      "current_price": 736.0,
+      "market_value": 80960.0,
+      "unrealized_return_pct": -0.540540540540535,
+      "holding_days": 0,
+      "concept_tag_names": [
+        "證券券商",
+        "投資控股",
+        "基礎產業:其他電子業"
+      ]
+    },
+    {
+      "stock_id": "2357",
+      "company_name": "華碩",
+      "quantity": 109,
+      "entry_date": "2026-12-08",
+      "entry_price": 740.0,
+      "current_price_date": "2026-12-08",
+      "current_price": 768.0,
+      "market_value": 83712.0,
+      "unrealized_return_pct": 3.7837837837837895,
+      "holding_days": 0,
+      "concept_tag_names": [
+        "主機板/板卡",
+        "AI伺服器",
+        "證券券商",
+        "工具機/自動化設備",
+        "投資控股",
+        "晶圓製程設備零組件",
+        "檢測設備/服務",
+        "票券金融"
+      ]
     }
   ],
   "trade_plan": {
     "sell_orders": [
       {
-        "stock_id": "2313",
-        "company_name": "華通",
-        "quantity": 410,
-        "price": 217.0,
-        "amount": 88970.0,
-        "concept_tag_names": [
-          "PCB/銅箔進階材料",
-          "塑膠原料/樹脂",
-          "證券券商",
-          "NB/PC代工",
-          "工具機零組件",
-          "投資控股",
-          "晶圓製程設備零組件",
-          "系統整合/資服"
-        ]
-      },
-      {
-        "stock_id": "2316",
-        "company_name": "楠梓電",
-        "quantity": 618,
-        "price": 118.5,
-        "amount": 73233.0,
-        "concept_tag_names": [
-          "證券券商",
-          "NB/PC代工",
-          "PCB/HDI",
-          "工具機零組件",
-          "投資控股",
-          "晶圓製程設備零組件",
-          "遊戲/數位內容",
-          "電子製造服務",
-          "PCB/銅箔進階材料",
-          "基礎產業:電子零組件業"
-        ]
-      },
-      {
-        "stock_id": "8996",
-        "company_name": "高力",
-        "quantity": 78,
-        "price": 1190.0,
-        "amount": 92820.0,
-        "concept_tag_names": [
-          "液冷散熱",
-          "證券券商",
-          "RF前端/功率放大器",
-          "化合物半導體/RF",
-          "投資控股",
-          "網安/網路設備",
-          "網通設備"
-        ]
-      }
-    ],
-    "buy_orders": [
-      {
-        "stock_id": "8099",
-        "company_name": "大世科",
-        "quantity": 398,
-        "price": 206.0,
-        "amount": 81988.0,
-        "action": "SELL_WEAKEST_BUY_CANDIDATE",
-        "entry_date": null,
-        "concept_tag_names": [
-          "網安/網路設備",
-          "證券券商",
-          "工具機/自動化設備",
-          "工程營造",
-          "投資控股",
-          "晶圓製程設備零組件",
-          "檢測設備/服務",
-          "系統整合/資服",
-          "基礎產業:資訊服務業"
-        ]
-      },
-      {
-        "stock_id": "6409",
-        "company_name": "旭隼",
-        "quantity": 110,
-        "price": 741.0,
-        "amount": 81510.0,
-        "action": "SELL_WEAKEST_BUY_CANDIDATE",
-        "entry_date": null,
-        "concept_tag_names": [
-          "證券券商",
-          "投資控股",
-          "基礎產業:其他電子業"
-        ]
-      },
-      {
         "stock_id": "2357",
         "company_name": "華碩",
         "quantity": 109,
-        "price": 750.0,
-        "amount": 81750.0,
-        "action": "SELL_WEAKEST_BUY_CANDIDATE",
-        "entry_date": null,
+        "price": 768.0,
+        "amount": 83712.0,
         "concept_tag_names": [
           "主機板/板卡",
           "AI伺服器",
@@ -839,103 +750,54 @@ window.PUBLIC_FOLLOW_DATA = {
         ]
       }
     ],
-    "total_sell_amount": 255023.0,
-    "total_buy_amount": 245248.0,
-    "starting_cash": -7669.338377380336,
-    "net_cash_change": 9775.0,
-    "cash_after_plan": 2105.661622619664,
+    "buy_orders": [
+      {
+        "stock_id": "1727",
+        "company_name": "中華化",
+        "quantity": 1178,
+        "price": 69.5,
+        "amount": 81871.0,
+        "action": "SELL_WEAKEST_BUY_CANDIDATE",
+        "entry_date": null,
+        "concept_tag_names": [
+          "特用化學/材料",
+          "證券券商",
+          "投資控股",
+          "遊戲/數位內容"
+        ]
+      }
+    ],
+    "total_sell_amount": 83712.0,
+    "total_buy_amount": 81871.0,
+    "starting_cash": 2030.6616226196638,
+    "net_cash_change": 1841.0,
+    "cash_after_plan": 3871.661622619664,
     "needs_extra_cash": 0.0,
-    "remaining_cash": 2105.661622619664
+    "remaining_cash": 3871.661622619664
   },
   "today_candidates": [
     {
       "rank": 1,
-      "signal_date": "2026-12-07",
-      "stock_id": "8099",
-      "company_name": "大世科",
+      "signal_date": "2026-12-08",
+      "stock_id": "1727",
+      "company_name": "中華化",
       "action": "SELL_WEAKEST_BUY_CANDIDATE",
-      "reference_price": 206.0,
-      "target_amount": 82166.23232452394,
-      "suggested_quantity": 398,
-      "buy_amount": 81988.0,
-      "sell_stock_id": "2313",
-      "sell_company_name": "華通",
-      "sell_quantity": 410,
-      "sell_current_price": 217.0,
-      "sell_market_value": 88970.0,
+      "reference_price": 69.5,
+      "target_amount": 81917.33232452393,
+      "suggested_quantity": 1178,
+      "buy_amount": 81871.0,
+      "sell_stock_id": "2357",
+      "sell_company_name": "華碩",
+      "sell_quantity": 109,
+      "sell_current_price": 768.0,
+      "sell_market_value": 83712.0,
       "concept_tag_names": [
-        "網安/網路設備",
+        "特用化學/材料",
         "證券券商",
-        "工具機/自動化設備",
-        "工程營造",
         "投資控股",
-        "晶圓製程設備零組件",
-        "檢測設備/服務",
-        "系統整合/資服",
-        "基礎產業:資訊服務業"
+        "遊戲/數位內容"
       ],
       "sell_concept_tag_names": [
-        "PCB/銅箔進階材料",
-        "塑膠原料/樹脂",
-        "證券券商",
-        "NB/PC代工",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "系統整合/資服"
-      ],
-      "action_text": "換股買進"
-    },
-    {
-      "rank": 2,
-      "signal_date": "2026-12-07",
-      "stock_id": "6409",
-      "company_name": "旭隼",
-      "action": "SELL_WEAKEST_BUY_CANDIDATE",
-      "reference_price": 741.0,
-      "target_amount": 82166.23232452394,
-      "suggested_quantity": 110,
-      "buy_amount": 81510.0,
-      "sell_stock_id": "2316",
-      "sell_company_name": "楠梓電",
-      "sell_quantity": 618,
-      "sell_current_price": 118.5,
-      "sell_market_value": 73233.0,
-      "concept_tag_names": [
-        "證券券商",
-        "投資控股",
-        "基礎產業:其他電子業"
-      ],
-      "sell_concept_tag_names": [
-        "證券券商",
-        "NB/PC代工",
-        "PCB/HDI",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "遊戲/數位內容",
-        "電子製造服務",
-        "PCB/銅箔進階材料",
-        "基礎產業:電子零組件業"
-      ],
-      "action_text": "換股買進"
-    },
-    {
-      "rank": 3,
-      "signal_date": "2026-12-07",
-      "stock_id": "2357",
-      "company_name": "華碩",
-      "action": "SELL_WEAKEST_BUY_CANDIDATE",
-      "reference_price": 750.0,
-      "target_amount": 82166.23232452394,
-      "suggested_quantity": 109,
-      "buy_amount": 81750.0,
-      "sell_stock_id": "8996",
-      "sell_company_name": "高力",
-      "sell_quantity": 78,
-      "sell_current_price": 1190.0,
-      "sell_market_value": 92820.0,
-      "concept_tag_names": [
         "主機板/板卡",
         "AI伺服器",
         "證券券商",
@@ -945,44 +807,37 @@ window.PUBLIC_FOLLOW_DATA = {
         "檢測設備/服務",
         "票券金融"
       ],
-      "sell_concept_tag_names": [
-        "液冷散熱",
-        "證券券商",
-        "RF前端/功率放大器",
-        "化合物半導體/RF",
-        "投資控股",
-        "網安/網路設備",
-        "網通設備"
-      ],
       "action_text": "換股買進"
-    },
-    {
-      "rank": 4,
-      "signal_date": "2026-12-07",
-      "stock_id": "5457",
-      "company_name": "宣德",
-      "action": "WATCH_WEAKER_THAN_CURRENT_HOLDING",
-      "reference_price": 30.75,
-      "target_amount": 82166.23232452394,
-      "suggested_quantity": 2672,
-      "buy_amount": 82164.0,
-      "concept_tag_names": [
-        "證券券商",
-        "連接器/線束",
-        "塑膠原料/樹脂",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "環保/循環經濟",
-        "票券金融",
-        "精密沖壓/金屬件",
-        "電動車",
-        "基礎產業:電子零組件業"
-      ],
-      "action_text": "觀察"
     }
   ],
   "recent_entries": [
+    {
+      "stock_id": "8099",
+      "company_name": "大世科",
+      "entry_date": "2026-12-08",
+      "entry_price": 198.0,
+      "quantity": 398,
+      "cost": 78804.0,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "6409",
+      "company_name": "旭隼",
+      "entry_date": "2026-12-08",
+      "entry_price": 740.0,
+      "quantity": 110,
+      "cost": 81400.0,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "2357",
+      "company_name": "華碩",
+      "entry_date": "2026-12-08",
+      "entry_price": 740.0,
+      "quantity": 109,
+      "cost": 80660.0,
+      "concept_tag_names": null
+    },
     {
       "stock_id": "1815",
       "company_name": "富喬",
@@ -1063,36 +918,48 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 21,
       "cost": 73815.0,
       "concept_tag_names": null
-    },
-    {
-      "stock_id": "5274",
-      "company_name": "信驊",
-      "entry_date": "2026-11-26",
-      "entry_price": 9140.0,
-      "quantity": 8,
-      "cost": 73120.0,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "7769",
-      "company_name": "鴻勁",
-      "entry_date": "2026-11-26",
-      "entry_price": 3160.0,
-      "quantity": 23,
-      "cost": 72680.0,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "6515",
-      "company_name": "穎崴",
-      "entry_date": "2026-11-26",
-      "entry_price": 3300.0,
-      "quantity": 23,
-      "cost": 75900.0,
-      "concept_tag_names": null
     }
   ],
   "recent_closed_trades": [
+    {
+      "stock_id": "2313",
+      "company_name": "華通",
+      "entry_date": "2026-11-30",
+      "entry_price": 193.0,
+      "quantity": 410,
+      "exit_date": "2026-12-08",
+      "exit_price": 213.5,
+      "exit_reason": "follow_signal_replace",
+      "return_pct": 10.621761658031081,
+      "holding_days": 8,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "2316",
+      "company_name": "楠梓電",
+      "entry_date": "2026-11-30",
+      "entry_price": 122.5,
+      "quantity": 618,
+      "exit_date": "2026-12-08",
+      "exit_price": 115.5,
+      "exit_reason": "follow_signal_replace",
+      "return_pct": -5.714285714285716,
+      "holding_days": 8,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "8996",
+      "company_name": "高力",
+      "entry_date": "2026-11-27",
+      "entry_price": 934.0,
+      "quantity": 78,
+      "exit_date": "2026-12-08",
+      "exit_price": 1175.0,
+      "exit_reason": "follow_signal_replace",
+      "return_pct": 25.80299785867237,
+      "holding_days": 11,
+      "concept_tag_names": null
+    },
     {
       "stock_id": "8155",
       "company_name": "博智",
@@ -1208,45 +1075,6 @@ window.PUBLIC_FOLLOW_DATA = {
       "exit_reason": "follow_signal_replace",
       "return_pct": 0.3478260869565153,
       "holding_days": 10,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "3030",
-      "company_name": "德律",
-      "entry_date": "2026-11-18",
-      "entry_price": 220.0,
-      "quantity": 367,
-      "exit_date": "2026-11-26",
-      "exit_price": 215.0,
-      "exit_reason": "follow_signal_replace",
-      "return_pct": -2.2727272727272707,
-      "holding_days": 8,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "3617",
-      "company_name": "碩天",
-      "entry_date": "2026-11-16",
-      "entry_price": 279.0,
-      "quantity": 317,
-      "exit_date": "2026-11-26",
-      "exit_price": 237.0,
-      "exit_reason": "follow_signal_replace",
-      "return_pct": -15.053763440860212,
-      "holding_days": 10,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "6715",
-      "company_name": "嘉基",
-      "entry_date": "2026-11-23",
-      "entry_price": 284.5,
-      "quantity": 251,
-      "exit_date": "2026-11-26",
-      "exit_price": 284.5,
-      "exit_reason": "follow_signal_replace",
-      "return_pct": 0.0,
-      "holding_days": 3,
       "concept_tag_names": null
     }
   ]
