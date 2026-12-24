@@ -1,5 +1,5 @@
 window.PUBLIC_FOLLOW_DATA = {
-  "generated_at": "2026-12-23T18:37:29.334304+08:00",
+  "generated_at": "2026-12-24T18:44:23.013762+08:00",
   "public_note": "Static follow dashboard only. Backend code, database, cache, and parameter search files are local-only.",
   "assumptions": {
     "initial_capital": 300000.0,
@@ -8,25 +8,25 @@ window.PUBLIC_FOLLOW_DATA = {
     "position_sizing": "Capital is split across up to 5 positions with integer-share sizing."
   },
   "data_status": {
-    "signal_date": "2026-12-23",
-    "latest_chip_date": "2026-12-23",
-    "latest_price_date": "2026-12-23",
-    "candidate_count": 2,
+    "signal_date": "2026-12-24",
+    "latest_chip_date": "2026-12-24",
+    "latest_price_date": "2026-12-24",
+    "candidate_count": 1,
     "warning": null
   },
   "metrics": {
     "initial_capital": 300000.0,
-    "final_value": 371865.75958404545,
-    "cash": 5740.960687255894,
-    "total_return_pct": 23.955253194681813,
-    "annualized_return_pct": 25.842992736158266,
+    "final_value": 379714.75958404545,
+    "cash": -1498.740415954555,
+    "total_return_pct": 26.571586528015146,
+    "annualized_return_pct": 28.59334236146738,
     "start_date": "2026-01-16",
-    "end_date": "2026-12-23",
-    "closed_trade_count": 133,
-    "entry_count": 134,
+    "end_date": "2026-12-24",
+    "closed_trade_count": 135,
+    "entry_count": 136,
     "open_position_count": 5,
-    "closed_trade_win_rate_pct": 45.11278195488722,
-    "average_closed_trade_return_pct": -1.1947609310623621,
+    "closed_trade_win_rate_pct": 45.18518518518518,
+    "average_closed_trade_return_pct": -1.235135986063303,
     "max_drawdown_pct": -44.80392448760359,
     "performance_source": "actual_follow_account"
   },
@@ -672,6 +672,12 @@ window.PUBLIC_FOLLOW_DATA = {
       "equity": 371865.75958404545,
       "cash": 5740.960687255894,
       "position_count": 5
+    },
+    {
+      "date": "2026-12-24",
+      "equity": 379714.75958404545,
+      "cash": -1498.740415954555,
+      "position_count": 5
     }
   ],
   "holdings": [
@@ -681,11 +687,11 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 263,
       "entry_date": "2026-12-17",
       "entry_price": 288.0,
-      "current_price_date": "2026-12-23",
+      "current_price_date": "2026-12-24",
       "current_price": 295.0,
       "market_value": 77585.0,
       "unrealized_return_pct": 2.430555555555558,
-      "holding_days": 6,
+      "holding_days": 7,
       "concept_tag_names": [
         "電動車動力/電控",
         "證券券商",
@@ -694,30 +700,7 @@ window.PUBLIC_FOLLOW_DATA = {
         "晶圓製程設備零組件",
         "檢測設備/服務",
         "系統整合/資服",
-        "遊戲/數位內容",
         "電池材料"
-      ]
-    },
-    {
-      "stock_id": "8926",
-      "company_name": "台汽電",
-      "quantity": 1446,
-      "entry_date": "2026-12-17",
-      "entry_price": 51.900001525878906,
-      "current_price_date": "2026-12-23",
-      "current_price": 56.29999923706055,
-      "market_value": 81409.79889678955,
-      "unrealized_return_pct": 8.477837344547412,
-      "holding_days": 6,
-      "concept_tag_names": [
-        "汽電共生/售電",
-        "證券券商",
-        "太陽能",
-        "工程營造",
-        "投資控股",
-        "環保/循環經濟",
-        "遊戲/數位內容",
-        "電動車"
       ]
     },
     {
@@ -726,49 +709,23 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 126,
       "entry_date": "2026-12-21",
       "entry_price": 643.0,
-      "current_price_date": "2026-12-23",
-      "current_price": 532.0,
-      "market_value": 67032.0,
-      "unrealized_return_pct": -17.26283048211509,
-      "holding_days": 2,
+      "current_price_date": "2026-12-24",
+      "current_price": 561.0,
+      "market_value": 70686.0,
+      "unrealized_return_pct": -12.75272161741835,
+      "holding_days": 3,
       "concept_tag_names": [
         "ABF載板",
         "PCB/HDI",
-        "晶圓製程設備零組件",
-        "證券券商",
-        "NB/PC代工",
-        "RF前端/功率放大器",
-        "化合物半導體/RF",
-        "工具機/自動化設備",
-        "工具機零組件",
-        "工程營造",
-        "投資控股",
-        "檢測設備/服務",
-        "無塵室/廠務工程",
-        "PCB/銅箔進階材料"
-      ]
-    },
-    {
-      "stock_id": "6213",
-      "company_name": "聯茂",
-      "quantity": 169,
-      "entry_date": "2026-12-21",
-      "entry_price": 478.0,
-      "current_price_date": "2026-12-23",
-      "current_price": 392.0,
-      "market_value": 66248.0,
-      "unrealized_return_pct": -17.991631799163176,
-      "holding_days": 2,
-      "concept_tag_names": [
-        "CCL/銅箔基板",
-        "PCB/HDI",
         "PCB/CCL",
         "證券券商",
-        "PCB/銅箔進階材料",
+        "MLCC/被動元件",
+        "NB/PC代工",
         "工具機零組件",
         "投資控股",
         "晶圓製程設備零組件",
-        "玻璃/建材玻璃"
+        "被動元件",
+        "PCB/銅箔進階材料"
       ]
     },
     {
@@ -777,11 +734,11 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 175,
       "entry_date": "2026-12-22",
       "entry_price": 458.5,
-      "current_price_date": "2026-12-23",
-      "current_price": 422.0,
-      "market_value": 73850.0,
-      "unrealized_return_pct": -7.960741548527805,
-      "holding_days": 1,
+      "current_price_date": "2026-12-24",
+      "current_price": 422.5,
+      "market_value": 73937.5,
+      "unrealized_return_pct": -7.851690294438384,
+      "holding_days": 2,
       "concept_tag_names": [
         "AI ASIC/高速運算IC",
         "驅動IC",
@@ -791,109 +748,18 @@ window.PUBLIC_FOLLOW_DATA = {
         "記憶體",
         "半導體IP/設計服務"
       ]
-    }
-  ],
-  "trade_plan": {
-    "sell_orders": [
-      {
-        "stock_id": "6213",
-        "company_name": "聯茂",
-        "quantity": 169,
-        "price": 392.0,
-        "amount": 66248.0,
-        "concept_tag_names": [
-          "CCL/銅箔基板",
-          "PCB/HDI",
-          "PCB/CCL",
-          "證券券商",
-          "PCB/銅箔進階材料",
-          "工具機零組件",
-          "投資控股",
-          "晶圓製程設備零組件",
-          "玻璃/建材玻璃"
-        ]
-      },
-      {
-        "stock_id": "8926",
-        "company_name": "台汽電",
-        "quantity": 1446,
-        "price": 56.29999923706055,
-        "amount": 81409.79889678955,
-        "concept_tag_names": [
-          "汽電共生/售電",
-          "證券券商",
-          "太陽能",
-          "工程營造",
-          "投資控股",
-          "環保/循環經濟",
-          "遊戲/數位內容",
-          "電動車"
-        ]
-      }
-    ],
-    "buy_orders": [
-      {
-        "stock_id": "6922",
-        "company_name": "宸曜",
-        "quantity": 307,
-        "price": 242.0,
-        "amount": 74294.0,
-        "action": "SELL_WEAKEST_BUY_CANDIDATE",
-        "entry_date": null,
-        "concept_tag_names": [
-          "IPC/邊緣運算",
-          "工業電腦",
-          "證券券商",
-          "工具機/自動化設備",
-          "投資控股",
-          "散熱",
-          "晶圓製程設備零組件",
-          "機器人",
-          "檢測設備/服務",
-          "自動化控制/工控",
-          "風扇/散熱",
-          "基礎產業:電腦及週邊設備業"
-        ]
-      },
-      {
-        "stock_id": "6753",
-        "company_name": "龍德造船",
-        "quantity": 609,
-        "price": 122.0,
-        "amount": 74298.0,
-        "action": "SELL_WEAKEST_BUY_CANDIDATE",
-        "entry_date": null,
-        "concept_tag_names": [
-          "軍工",
-          "證券券商",
-          "投資控股"
-        ]
-      }
-    ],
-    "total_sell_amount": 147657.79889678955,
-    "total_buy_amount": 148592.0,
-    "starting_cash": 5740.960687255894,
-    "net_cash_change": -934.2011032104492,
-    "cash_after_plan": 4806.759584045445,
-    "needs_extra_cash": 0.0,
-    "remaining_cash": 4806.759584045445
-  },
-  "today_candidates": [
+    },
     {
-      "rank": 1,
-      "signal_date": "2026-12-23",
       "stock_id": "6922",
       "company_name": "宸曜",
-      "action": "SELL_WEAKEST_BUY_CANDIDATE",
-      "reference_price": 242.0,
-      "target_amount": 74373.15191680909,
-      "suggested_quantity": 307,
-      "buy_amount": 74294.0,
-      "sell_stock_id": "6213",
-      "sell_company_name": "聯茂",
-      "sell_quantity": 169,
-      "sell_current_price": 392.0,
-      "sell_market_value": 66248.0,
+      "quantity": 307,
+      "entry_date": "2026-12-24",
+      "entry_price": 260.0,
+      "current_price_date": "2026-12-24",
+      "current_price": 266.0,
+      "market_value": 81662.0,
+      "unrealized_return_pct": 2.3076923076922995,
+      "holding_days": 0,
       "concept_tag_names": [
         "IPC/邊緣運算",
         "工業電腦",
@@ -907,54 +773,125 @@ window.PUBLIC_FOLLOW_DATA = {
         "自動化控制/工控",
         "風扇/散熱",
         "基礎產業:電腦及週邊設備業"
-      ],
-      "sell_concept_tag_names": [
-        "CCL/銅箔基板",
-        "PCB/HDI",
-        "PCB/CCL",
-        "證券券商",
-        "PCB/銅箔進階材料",
-        "工具機零組件",
-        "投資控股",
-        "晶圓製程設備零組件",
-        "玻璃/建材玻璃"
-      ],
-      "action_text": "換股買進"
+      ]
     },
     {
-      "rank": 2,
-      "signal_date": "2026-12-23",
       "stock_id": "6753",
       "company_name": "龍德造船",
-      "action": "SELL_WEAKEST_BUY_CANDIDATE",
-      "reference_price": 122.0,
-      "target_amount": 74373.15191680909,
-      "suggested_quantity": 609,
-      "buy_amount": 74298.0,
-      "sell_stock_id": "8926",
-      "sell_company_name": "台汽電",
-      "sell_quantity": 1446,
-      "sell_current_price": 56.29999923706055,
-      "sell_market_value": 81409.79889678955,
+      "quantity": 609,
+      "entry_date": "2026-12-24",
+      "entry_price": 125.5,
+      "current_price_date": "2026-12-24",
+      "current_price": 127.0,
+      "market_value": 77343.0,
+      "unrealized_return_pct": 1.195219123505975,
+      "holding_days": 0,
       "concept_tag_names": [
         "軍工",
         "證券券商",
         "投資控股"
+      ]
+    }
+  ],
+  "trade_plan": {
+    "sell_orders": [
+      {
+        "stock_id": "6753",
+        "company_name": "龍德造船",
+        "quantity": 609,
+        "price": 127.0,
+        "amount": 77343.0,
+        "concept_tag_names": [
+          "軍工",
+          "證券券商",
+          "投資控股"
+        ]
+      }
+    ],
+    "buy_orders": [
+      {
+        "stock_id": "4174",
+        "company_name": "浩鼎",
+        "quantity": 474,
+        "price": 160.0,
+        "amount": 75840.0,
+        "action": "SELL_WEAKEST_BUY_CANDIDATE",
+        "entry_date": null,
+        "concept_tag_names": [
+          "證券券商",
+          "ASIC設計服務",
+          "半導體IP/設計服務",
+          "投資控股",
+          "新藥",
+          "特用化學/材料",
+          "遊戲/VR裝置",
+          "遊戲/數位內容",
+          "基礎產業:生技醫療業"
+        ]
+      }
+    ],
+    "total_sell_amount": 77343.0,
+    "total_buy_amount": 75840.0,
+    "starting_cash": -1498.740415954555,
+    "net_cash_change": 1503.0,
+    "cash_after_plan": 4.259584045445081,
+    "needs_extra_cash": 0.0,
+    "remaining_cash": 4.259584045445081
+  },
+  "today_candidates": [
+    {
+      "rank": 1,
+      "signal_date": "2026-12-24",
+      "stock_id": "4174",
+      "company_name": "浩鼎",
+      "action": "SELL_WEAKEST_BUY_CANDIDATE",
+      "reference_price": 160.0,
+      "target_amount": 75942.95191680909,
+      "suggested_quantity": 474,
+      "buy_amount": 75840.0,
+      "sell_stock_id": "6753",
+      "sell_company_name": "龍德造船",
+      "sell_quantity": 609,
+      "sell_current_price": 127.0,
+      "sell_market_value": 77343.0,
+      "concept_tag_names": [
+        "證券券商",
+        "ASIC設計服務",
+        "半導體IP/設計服務",
+        "投資控股",
+        "新藥",
+        "特用化學/材料",
+        "遊戲/VR裝置",
+        "遊戲/數位內容",
+        "基礎產業:生技醫療業"
       ],
       "sell_concept_tag_names": [
-        "汽電共生/售電",
+        "軍工",
         "證券券商",
-        "太陽能",
-        "工程營造",
-        "投資控股",
-        "環保/循環經濟",
-        "遊戲/數位內容",
-        "電動車"
+        "投資控股"
       ],
       "action_text": "換股買進"
     }
   ],
   "recent_entries": [
+    {
+      "stock_id": "6922",
+      "company_name": "宸曜",
+      "entry_date": "2026-12-24",
+      "entry_price": 260.0,
+      "quantity": 307,
+      "cost": 79820.0,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "6753",
+      "company_name": "龍德造船",
+      "entry_date": "2026-12-24",
+      "entry_price": 125.5,
+      "quantity": 609,
+      "cost": 76429.5,
+      "concept_tag_names": null
+    },
     {
       "stock_id": "6531",
       "company_name": "愛普*",
@@ -1044,27 +981,35 @@ window.PUBLIC_FOLLOW_DATA = {
       "quantity": 16,
       "cost": 75040.0,
       "concept_tag_names": null
-    },
-    {
-      "stock_id": "6510",
-      "company_name": "精測",
-      "entry_date": "2026-12-11",
-      "entry_price": 2190.0,
-      "quantity": 34,
-      "cost": 74460.0,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "1727",
-      "company_name": "中華化",
-      "entry_date": "2026-12-09",
-      "entry_price": 69.19999694824219,
-      "quantity": 1178,
-      "cost": 81517.5964050293,
-      "concept_tag_names": null
     }
   ],
   "recent_closed_trades": [
+    {
+      "stock_id": "6213",
+      "company_name": "聯茂",
+      "entry_date": "2026-12-21",
+      "entry_price": 478.0,
+      "quantity": 169,
+      "exit_date": "2026-12-24",
+      "exit_price": 400.0,
+      "exit_reason": "follow_signal_replace",
+      "return_pct": -16.317991631799167,
+      "holding_days": 3,
+      "concept_tag_names": null
+    },
+    {
+      "stock_id": "8926",
+      "company_name": "台汽電",
+      "entry_date": "2026-12-17",
+      "entry_price": 51.900001525878906,
+      "quantity": 1446,
+      "exit_date": "2026-12-24",
+      "exit_price": 56.29999923706055,
+      "exit_reason": "follow_signal_replace",
+      "return_pct": 8.477837344547412,
+      "holding_days": 7,
+      "concept_tag_names": null
+    },
     {
       "stock_id": "2408",
       "company_name": "南亞科",
@@ -1193,32 +1138,6 @@ window.PUBLIC_FOLLOW_DATA = {
       "exit_reason": "follow_signal_replace",
       "return_pct": -10.317460317460315,
       "holding_days": 7,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "1815",
-      "company_name": "富喬",
-      "entry_date": "2026-12-04",
-      "entry_price": 133.5,
-      "quantity": 705,
-      "exit_date": "2026-12-11",
-      "exit_price": 105.0,
-      "exit_reason": "follow_signal_replace",
-      "return_pct": -21.34831460674157,
-      "holding_days": 7,
-      "concept_tag_names": null
-    },
-    {
-      "stock_id": "2357",
-      "company_name": "華碩",
-      "entry_date": "2026-12-08",
-      "entry_price": 740.0,
-      "quantity": 109,
-      "exit_date": "2026-12-09",
-      "exit_price": 773.0,
-      "exit_reason": "follow_signal_replace",
-      "return_pct": 4.459459459459469,
-      "holding_days": 1,
       "concept_tag_names": null
     }
   ]
